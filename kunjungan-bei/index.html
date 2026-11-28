@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokumentasi Digital Kunjungan Industri – Bursa Efek Indonesia</title>
+  <meta name="description" content="Website dokumentasi kunjungan industri ke Bursa Efek Indonesia: profil BEI, rangkaian kegiatan, galeri foto, vlog 90 detik, kesimpulan dan refleksi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#konten">Lewati ke konten</a>
+
+  <header class="site-header" id="atas">
+    <div class="wrap bar">
+      <a class="brand" href="#beranda" aria-label="Kunjungan BEI, ke beranda"><span class="brand-mark" aria-hidden="true">▲</span> Kunjungan BEI</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil BEI</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#belajar">Simulasi</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#vlog">Vlog</a>
+        <a href="#refleksi">Refleksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <!-- ============ BERANDA ============ -->
+    <section class="hero" id="beranda">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="kicker">Kunjungan industri · Kamis, 19 November 2026</p>
+          <h1>Dari ruang kelas ke lantai bursa</h1>
+          <p class="lead">Catatan digital kunjungan kami ke Bursa Efek Indonesia: apa yang dipelajari, apa yang dilihat, dan apa yang tersisa setelah pulang.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#kegiatan">Lihat rangkaian kegiatan</a>
+            <a class="btn" href="#vlog">Tonton vlog 90 detik</a>
+          </div>
+          <p class="byline">Disusun oleh <strong data-nama>Nama Siswa</strong>, <span data-kelas>Kelas XI</span> · <span data-sekolah>Nama Sekolah</span></p>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/img/foto-bersama.jpg" alt="Foto bersama seluruh peserta kunjungan di depan papan indeks IDX Composite di Main Hall BEI" width="1280" height="719" fetchpriority="high">
+          <figcaption>Foto bersama di Main Hall, di bawah papan indeks IDX Composite.</figcaption>
+        </figure>
+      </div>
+
+      <div class="ticker" role="marquee" aria-label="Ringkasan kunjungan">
+        <div class="ticker-track" id="tickerTrack">
+          <span class="t"><b>IHSG</b> 5.252,62 <i class="up">▲ 0,09%</i> <small>papan BEI, 09.28</small></span>
+          <span class="t"><b>MODAL VIRTUAL</b> Rp5.000.000</span>
+          <span class="t"><b>SESI KEGIATAN</b> 5 <i class="up">▲</i></span>
+          <span class="t"><b>SEKTOR IDX-IC</b> 11</span>
+          <span class="t"><b>FOTO</b> 10 dokumentasi</span>
+          <span class="t"><b>VLOG</b> 90 detik <i class="up">▲</i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROFIL BEI ============ -->
+    <section class="section" id="profil">
+      <div class="wrap">
+        <h2>Profil Bursa Efek Indonesia</h2>
+        <div class="profil-grid">
+          <div class="profil-text">
+            <p>Bursa Efek Indonesia (BEI), dalam bahasa Inggris Indonesia Stock Exchange (IDX), adalah penyelenggara pasar tempat saham, obligasi, dan instrumen pasar modal lainnya diperdagangkan. Perusahaan yang butuh dana untuk tumbuh bertemu dengan investor yang ingin menanamkan dananya.</p>
+            <p>BEI berkantor di Jakarta dan menjadi rumah bagi perusahaan tercatat dari berbagai sektor. Di Main Hall, papan indeks, layar pergerakan saham, dan lambang globe merah menjadi pemandangan pertama yang kami lihat.</p>
+
+            <h3>Jejak singkat pasar modal Indonesia</h3>
+            <ol class="sejarah">
+              <li><span class="yr">1912</span><span>Pasar modal pertama di Hindia Belanda dibuka di Batavia.</span></li>
+              <li><span class="yr">1977</span><span>Pasar modal Indonesia diaktifkan kembali.</span></li>
+              <li><span class="yr">2007</span><span>Bursa Efek Jakarta dan Bursa Efek Surabaya bergabung menjadi Bursa Efek Indonesia.</span></li>
+              <li><span class="yr">2026</span><span>Spanduk “49 Tahun Pasar Modal Indonesia” terpasang saat kami berkunjung.</span></li>
+            </ol>
+          </div>
+
+          <div class="sektor" id="sektor">
+            <h3>Jelajahi sektor saham</h3>
+            <p class="small">Layar interaktif di ruang pamer BEI mengelompokkan perusahaan ke dalam sektor. Pilih satu sektor.</p>
+            <div class="chips" role="tablist" aria-label="Sektor saham" id="sektorChips"></div>
+            <div class="sektor-panel" id="sektorPanel" role="tabpanel" aria-live="polite"></div>
+            <figure class="sektor-foto">
+              <img src="assets/img/sektor-saham.jpg" alt="Layar proyeksi peta kota dengan ikon sektor: Energi, Barang Baku, Perindustrian, Keuangan, Teknologi, dan lainnya" loading="lazy" width="1599" height="899">
+              <figcaption>Layar “Tumbuh dan berkembang melalui go public” di ruang pamer.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KEGIATAN ============ -->
+    <section class="section alt" id="kegiatan">
+      <div class="wrap">
+        <h2>Rangkaian kegiatan kunjungan</h2>
+        <p class="section-lead">Lima sesi dari kedatangan sampai tanya jawab. Pilih tahapan untuk melihat isinya.</p>
+
+        <div class="steps">
+          <ol class="step-list" id="stepList" aria-label="Tahapan kegiatan"></ol>
+          <article class="step-detail" id="stepDetail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIMULASI ============ -->
+    <section class="section" id="belajar">
+      <div class="wrap">
+        <h2>Pelajaran yang kami bawa pulang</h2>
+        <div class="lesson-row">
+          <figure class="quote-photo">
+            <img src="assets/img/kutipan-buffett.jpg" alt="Dinding bertuliskan Always invest for the long term, Warren Buffett" loading="lazy" width="1280" height="960">
+            <figcaption>Kutipan di ruang pamer yang paling saya ingat.</figcaption>
+          </figure>
+          <div>
+            <p>Di ruang pamer ada grafik neon yang membandingkan pertumbuhan tabungan, deposito, obligasi, emas, dan saham selama sepuluh tahun. Polanya sama: semakin lama dana bertumbuh, semakin lebar selisihnya.</p>
+            <p>Coba sendiri di bawah. Kami memakai modal Rp5.000.000, sama seperti tantangan simulasi di IDX Mobile.</p>
+          </div>
+        </div>
+
+        <div class="sim" id="sim">
+          <div class="sim-controls">
+            <label class="field">
+              <span>Modal awal (Rp)</span>
+              <input type="number" id="simModal" min="100000" step="100000" value="5000000" inputmode="numeric">
+            </label>
+            <label class="field">
+              <span>Lama investasi: <output id="simYearsOut">10</output> tahun</span>
+              <input type="range" id="simYears" min="1" max="15" value="10">
+            </label>
+            <ul class="legend" id="simLegend" aria-label="Pilih instrumen yang ditampilkan"></ul>
+          </div>
+          <div class="sim-board">
+            <svg id="simChart" viewBox="0 0 640 320" role="img" aria-labelledby="simTitle simDesc"></svg>
+            <h3 id="simTitle" class="sr">Grafik pertumbuhan modal</h3>
+            <p id="simDesc" class="sr"></p>
+            <p class="sim-note">Angka imbal hasil per tahun adalah asumsi sederhana untuk belajar, bukan data resmi dan bukan janji hasil. Investasi nyata punya risiko dan hasilnya berbeda-beda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERI ============ -->
+    <section class="section alt" id="galeri">
+      <div class="wrap">
+        <h2>Galeri dokumentasi</h2>
+        <p class="section-lead">Sepuluh foto dari hari kunjungan. Klik foto untuk memperbesar, gunakan tombol panah untuk berpindah.</p>
+        <div class="chips" id="galFilter" role="group" aria-label="Filter galeri"></div>
+        <ul class="gallery" id="gallery"></ul>
+      </div>
+    </section>
+
+    <!-- ============ VLOG ============ -->
+    <section class="section" id="vlog">
+      <div class="wrap narrow">
+        <h2>Vlog kunjungan</h2>
+        <p class="section-lead">Sembilan puluh detik yang merangkum hari itu.</p>
+        <div class="video-frame">
+          <video controls preload="metadata" poster="assets/img/poster-vlog.jpg" playsinline>
+            <source src="assets/video/vlog-kunjungan.mp4" type="video/mp4">
+            Peramban Anda tidak mendukung pemutaran video. Buka file assets/video/vlog-kunjungan.mp4 secara langsung.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFLEKSI ============ -->
+    <section class="section alt" id="refleksi">
+      <div class="wrap">
+        <h2>Kesimpulan dan refleksi</h2>
+
+        <div class="kesimpulan">
+          <article>
+            <h3>Bursa mempertemukan dua pihak</h3>
+            <p>Perusahaan mencari dana lewat go public, investor mencari peluang bertumbuh. BEI menyediakan tempat dan aturan agar keduanya bertemu secara adil dan teratur.</p>
+          </article>
+          <article>
+            <h3>Waktu adalah bahan utama</h3>
+            <p>Dari kutipan Buffett sampai grafik neon, pesannya konsisten: perencanaan dan kesabaran lebih menentukan daripada tebakan jangka pendek.</p>
+          </article>
+          <article>
+            <h3>Belajar boleh tanpa risiko</h3>
+            <p>Simulasi dengan modal virtual di IDX Mobile membuat kami berani mencoba memilih saham dan melihat nilainya berubah, tanpa mempertaruhkan uang sungguhan.</p>
+          </article>
+        </div>
+
+        <div class="refleksi">
+          <div class="tabs" role="tablist" aria-label="Refleksi pribadi" id="refTabs"></div>
+          <div class="tab-panel" id="refPanel" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p><strong>Digital Documentation of Industrial Visit – Bursa Efek Indonesia</strong></p>
+      <p><span data-nama>Nama Siswa</span> · <span data-kelas>Kelas XI</span> · <span data-sekolah>Nama Sekolah</span></p>
+      <a href="#atas">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Pratinjau foto">
+    <button class="lb-close" id="lbClose" aria-label="Tutup">×</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Foto sebelumnya">‹</button>
+    <figure>
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav next" id="lbNext" aria-label="Foto berikutnya">›</button>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
